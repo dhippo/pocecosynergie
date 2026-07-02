@@ -1,0 +1,16 @@
+# Cache de données (retéléchargé au besoin)
+region-aura.geojson
+
+# Ancien nom de sortie (si généré par une vieille commande)
+carte_aura.html
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# NB : public/index.html est VOLONTAIREMENT versionné (c'est le site déployé).

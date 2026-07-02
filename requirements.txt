@@ -1,0 +1,6 @@
+folium>=0.16
+requests>=2.28
+
+# --- Optionnel : application web « live » (voir app_streamlit.py) ---
+# streamlit>=1.30
+# streamlit-folium>=0.20
